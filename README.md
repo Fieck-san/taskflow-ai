@@ -1,12 +1,12 @@
 # 🚀 TaskFlow AI
 
-> AI-Powered Project Management Dashboard built with Next.js 14, TypeScript, and PostgreSQL
+> AI-Powered Project Management Dashboard built with Next.js 15, TypeScript, and PostgreSQL
 
-[![Next.js](https://img.shields.io/badge/Next.js-14-black?logo=next.js&logoColor=white)](https://nextjs.org/)
+[![Next.js](https://img.shields.io/badge/Next.js-15-black?logo=next.js&logoColor=white)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Prisma](https://img.shields.io/badge/Prisma-5.0-2D3748?logo=prisma&logoColor=white)](https://www.prisma.io/)
+[![Prisma](https://img.shields.io/badge/Prisma-6-2D3748?logo=prisma&logoColor=white)](https://www.prisma.io/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15-316192?logo=postgresql&logoColor=white)](https://www.postgresql.org/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.0-38B2AC?logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38B2AC?logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
 
 ## ✨ Features
 
@@ -26,13 +26,13 @@
 ### 🛡️ Enterprise-Ready
 - **Secure Authentication** - NextAuth.js with multiple providers
 - **Type Safety** - End-to-end TypeScript with Prisma
-- **Performance Optimized** - Next.js 14 App Router with RSC
+- **Performance Optimized** - Next.js 15 App Router with RSC
 - **Responsive Design** - Mobile-first UI with Tailwind CSS
 
 ## 🏗️ Tech Stack
 
 ### Frontend
-- **Next.js 14** - React framework with App Router
+- **Next.js 15** - React framework with App Router
 - **TypeScript** - Type-safe development
 - **Tailwind CSS** - Utility-first CSS framework
 - **Shadcn/UI** - Beautiful, accessible components
@@ -55,12 +55,13 @@
 - Node.js 18+ 
 - PostgreSQL database (or Supabase account)
 - Git
+- [Ollama](https://ollama.com) with `qwen2.5-coder:7b` (optional, for AI chat)
 
 ### Installation
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/taskflow-ai.git
+   git clone https://github.com/Fieck-san/taskflow-ai.git
    cd taskflow-ai
    ```
 
@@ -77,7 +78,7 @@
 
 4. **Initialize database**
    ```bash
-   npx prisma migrate dev --name init
+   npx prisma migrate dev
    npx prisma generate
    ```
 
@@ -94,7 +95,7 @@
 ```
 taskflow-ai/
 ├── src/
-│   ├── app/                 # Next.js 14 App Router
+│   ├── app/                 # Next.js 15 App Router
 │   │   ├── globals.css      # Global styles
 │   │   ├── layout.tsx       # Root layout
 │   │   └── page.tsx         # Home page
@@ -144,7 +145,7 @@ Following [Conventional Commits](https://www.conventionalcommits.org/):
 ## 🛣️ Roadmap
 
 ### Phase 1: Foundation ✅
-- [x] Project setup with Next.js 14
+- [x] Project setup with Next.js 15
 - [x] Database schema design
 - [x] Basic authentication structure
 - [x] GitHub repository setup
@@ -186,7 +187,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👨‍💻 About
 
-Built by [Your Name] as a demonstration of modern full-stack development skills including:
+Built by [Fieck-san](https://github.com/Fieck-san) as a demonstration of modern full-stack development skills including:
 - **Frontend**: React, Next.js, TypeScript, Tailwind CSS
 - **Backend**: Node.js, Prisma, PostgreSQL
 - **AI Integration**: OpenAI API, intelligent features
@@ -196,4 +197,4 @@ Built by [Your Name] as a demonstration of modern full-stack development skills 
 
 ⭐ **Star this repo** if you find it helpful! Follow my journey as I build TaskFlow AI into a production-ready application.
 
-[🔗 Live Demo](https://taskflow-ai.vercel.app) | [📧 Contact](mailto:your.email@example.com) | [💼 LinkedIn](https://linkedin.com/in/yourprofile)
+[🔗 Live Demo](https://taskflow-ai.vercel.app)
